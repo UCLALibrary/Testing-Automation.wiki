@@ -1,0 +1,1 @@
+# How to create new TEMPLATES from FEATURE files
