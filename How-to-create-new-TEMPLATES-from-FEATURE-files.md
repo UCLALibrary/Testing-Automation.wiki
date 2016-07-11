@@ -1,6 +1,6 @@
 # Creating a template from a feature file
 Things you'll need:
-* a .feature file
+* at least one .feature file
 * a variables.csv file
 * a Makefile (optional)
 
@@ -10,7 +10,7 @@ A makefile is simply a text file in the current directory named Makefile that he
 
 [Making a template WITHOUT a Makefile](#making-a-template-without-a-makefile) - for making one or two templates at a time
 
-## Making a template WITH a Makefile
+### Making a template WITH a Makefile
 
 Use the Makefile available in the /working folder from this repo. For your convenience, here is the code reproduced below:
 
@@ -60,4 +60,4 @@ $ make alltemp
 ```
 Check working directory for a number of "\<FILE\>-template.feature" files after running make alltemp.
 
-## Making a template WITOUT a Makefile
+## Making a template WITHOUT a Makefile
