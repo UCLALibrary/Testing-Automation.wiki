@@ -44,7 +44,7 @@ Use this format to insert an entry into the regular text dictionary:
 ```
 errors['<TEXT_OF_ERROR>'] = '<FRIENDLY_ERROR_MESSAGE>'
 ```
-Replace /<TEXT_OF_ERROR> with the EXACT error message outputted by Behat when running your .feature file. The script will cycle through and look for an exact match, and output <FRIENDLY_ERROR_MESSAGE> if the match is found.
+Replace \<TEXT_OF_ERROR> with the EXACT error message outputted by Behat when running your .feature file. The script will cycle through and look for an exact match, and output <FRIENDLY_ERROR_MESSAGE> if the match is found.
 
 ### Format for updating regex dictionary
 
