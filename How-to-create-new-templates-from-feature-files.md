@@ -2,6 +2,7 @@
 Things you'll need:
 * at least one .feature file
 * a variables.csv file
+* [maketemp.py](https://github.com/UCLALibrary/Testing-Automation/tree/master/scripts), found in /scripts
 * a Makefile (optional)
 
 A makefile is simply a text file in the current directory named Makefile that helps automate instructions. It is most helpful when dealing with a large number of files that all need to be processed in the same exact way.
