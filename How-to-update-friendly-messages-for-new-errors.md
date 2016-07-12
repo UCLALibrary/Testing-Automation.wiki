@@ -44,7 +44,7 @@ Use this format to insert an entry into the regular text dictionary:
 ```
 errors['<TEXT_OF_ERROR>'] = '<FRIENDLY_ERROR_MESSAGE>'
 ```
-Replace \<TEXT_OF_ERROR> with the EXACT error message outputted by Behat when running your .feature file. The script will cycle through and look for an exact match, and output <FRIENDLY_ERROR_MESSAGE> if the match is found.
+Replace \<TEXT_OF_ERROR> with the EXACT error message outputted by Behat when running your .feature file. The script will cycle through and look for an exact match, and output \<FRIENDLY_ERROR_MESSAGE> if the match is found.
 
 ### Format for updating regex dictionary
 
@@ -57,7 +57,7 @@ Use this format to insert an entry into the regex dictionary:
 ```
 errors_expression['<TEXT_OF_ERROR_WITH_EXPRESSIONS>'] = '<FRIENDLY_ERROR_MESSAGE>'
 ```
-Replace <TEXT_OF_ERROR_WITH_EXPRESSIONS> with the regex expression that will select the exact error message that you need. The script will cycle through and look for an exact match, and output <FRIENDLY_ERROR_MESSAGE> if the match is found.
+Replace \<TEXT_OF_ERROR_WITH_EXPRESSIONS> with the regex expression that will select the exact error message that you need. The script will cycle through and look for an exact match, and output \<FRIENDLY_ERROR_MESSAGE> if the match is found.
 
 Use  http://regexr.com/ to help with writing the expressions that will select the errors you need.
 
@@ -80,16 +80,16 @@ Examples:
 ```
 errors_expression['(Current page is "([/a-z0-9-&=+]+)", but "([/a-z0-9-&=+]+)" expected.)'] = 'Url is incorrect.'
 ```
-Even if there are other lines of output that contain the phrase "Current page is", there will be no friendly message outputted if the entire phrase does not match exactly "Current page is <...>, but <...> expected.", where <...> is any variable.
+Even if there are other lines of output that contain the phrase "Current page is", there will be no friendly message outputted if the entire phrase does not match exactly "Current page is \<...>, but \<...> expected.", where \<...> is any variable.
 
 # Formatting friendly messages
-Separate each friendly message associated with the same error with a newline \n organize them into bullet points.
+Separate each friendly message associated with the same error with a newline \\n organize them into bullet points.
 
 Example:
 ```
 errors_expression['<SOME_ERROR>'] = 'Url is incorrect.\nVariable or Variable set may be incorrect.\nDid javascript open new window? -> Use Gherkin line "Then I switch to the next window"\nAre there two links on this page with the exact same text name?\nAre you on the website you\'re trying to test on?'
 ```
-When <SOME_ERROR> occurs, the output will look like this:
+When \<SOME_ERROR> occurs, the output will look like this:
 * Url is incorrect.
 * Variable or Variable set may be incorrect.
 * Did javascript open new window? -> Use Gherkin line "Then I switch to the next window"
