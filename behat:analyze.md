@@ -14,3 +14,6 @@ This command in the laravel suite will go throught the *tests_results* table and
   - Check the result against the plain text errors array
   - Check the result against the regex errors array
   - Save the message to the database.
+
+## Constructor
+- Defines all of the plain text errors and all of the regex errors.
