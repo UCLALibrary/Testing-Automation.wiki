@@ -1,4 +1,4 @@
-#Behat:compile
+#behat:compile
 
 ## Example Command Syntax
 ```
