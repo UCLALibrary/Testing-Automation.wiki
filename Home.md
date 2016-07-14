@@ -8,6 +8,4 @@ Python Scripts
 - [Template](https://github.com/UCLALibrary/Testing-Automation/wiki/How-to-create-new-templates-from-feature-files)
 
 PHP
-- FriendlyMessages
-- Compile
-- Execute
+- [behat:compile](https://github.com/UCLALibrary/Testing-Automation/wiki/behat:compile)
