@@ -11,7 +11,8 @@ This command in the laravel suite will take a compiled feature file and execute 
 ## Process Hiercharchy
 - Runs the `behat:compile` [command](https://github.com/UCLALibrary/Testing-Automation/wiki/behat:compile) to get the compiled feature file.
 - Gets arguments attached to local variables.
-- Executes behat with the desired compiled feature file. `exec(base_path().'/bin/behat --format html '.$name.".feature", $output);`
+- Executes behat with the desired compiled feature file. 
+`exec(base_path().'/bin/behat --format html '.$name.".feature", $output);`
 - Reads the html outputted by behat
 - Gets only the results div using a DOM library.
 - Attempts to determine if the test succeeded or failed.
