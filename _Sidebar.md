@@ -4,3 +4,4 @@
 
 ##PHP
 - [behat:compile](https://github.com/UCLALibrary/Testing-Automation/wiki/behat:compile)
+- [behat:execute](https://github.com/UCLALibrary/Testing-Automation/wiki/behat:execute)
