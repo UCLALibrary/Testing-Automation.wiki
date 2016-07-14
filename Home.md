@@ -11,6 +11,7 @@ Kindly look to the box on the right for feature documentation.
 - Commands
   - [behat:compile](https://github.com/UCLALibrary/Testing-Automation/wiki/behat:compile)
   - [behat:execute](https://github.com/UCLALibrary/Testing-Automation/wiki/behat:execute)
+  - [behat:analyze](https://github.com/UCLALibrary/Testing-Automation/wiki/behat:analyze)
 
 ## Todos
 - Commands
