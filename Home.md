@@ -105,3 +105,5 @@ Kindly look to the box on the right for feature documentation.
   - Send Emails, Texts
   - [Confluence](https://docs.atlassian.com/atlassian-confluence/REST/latest-server/)
   - [Jira](https://docs.atlassian.com/jira/REST/6.4.9/)
+- Bugs
+  - Make it so you cannot assign the same category to the same test multiple time.
