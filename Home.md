@@ -101,6 +101,7 @@ Kindly look to the box on the right for feature documentation.
   - Add a search box to search by name for the tests (`/`) page.
   - Setup jGrowl to use ajax notifications for when the test is finished.
   - Add create categories to the system.
+  - In the navbar group the variable and sets into `Templating`
 - Notifications
   - Send Emails, Texts
   - [Confluence](https://docs.atlassian.com/atlassian-confluence/REST/latest-server/)
