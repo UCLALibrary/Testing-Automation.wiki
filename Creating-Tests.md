@@ -11,6 +11,7 @@ There are many ways to run a test. The first and easiest:
 - Select a set or click on default
 - Wait a few seconds for the queue to process.
 - Thats it.
+
 The second way is to setup a scheduler
 - Go to the `/schedulers` page or click on Schedulers in the navbar.
 - Click on the `+ Create` button.
