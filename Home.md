@@ -31,7 +31,7 @@ Kindly look to the box on the right for feature documentation.
 - Get all of the roles linked above
 - Setup the hosts for ansible
 - Make the `main.yml`
-  - ``` ---
+``` ---
 - name: setup behat-env
   sudo: true
   hosts: webservers
