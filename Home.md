@@ -95,3 +95,7 @@ Kindly look to the box on the right for feature documentation.
 - Commands
   - behat:analyze
     - Get all of the plain text and regex to a database.
+  - behat:pull
+    - Get a folder of feature files from a github repo and process them into the system
+- Web
+  - Add a search box to search by name for the tests (`/`) page.
