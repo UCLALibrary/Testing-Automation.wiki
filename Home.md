@@ -27,6 +27,70 @@ Kindly look to the box on the right for feature documentation.
   - [geerlingguy.firewall](https://github.com/geerlingguy/ansible-role-firewall)
   - [ansible_uclalib_role_behat](https://github.com/dynamicsystems/ansible_roles/tree/master/ansible_uclalib_role_behat)
 
+## Installation 
+- Get all of the roles linked above
+- Setup the hosts for ansible
+- Make the `main.yml`
+  - ```---
+- name: setup behat-env
+  sudo: true
+  hosts: webservers
+
+  vars:
+    mysql_port: 3306                 # The port for mysql server to listen
+    mysql_bind_address: "0.0.0.0"    # The bind address for mysql server
+    mysql_root_db_pass: 123       # The root DB password
+
+    # A list that has all the databases to be
+    # created and their replication status:
+    mysql_db:
+    - name: behat
+      replicate: yes
+
+    # A list of the mysql users to be created
+    # and their password and privileges:
+    mysql_users:
+    - name: benz
+      pass: foobar
+      priv: "*.*:ALL"
+
+    # If the database is replicated the users
+    # to be used for replication:
+    mysql_repl_user:
+    - name: behat
+      pass: 123
+
+    # The role of this server in replication:
+    mysql_repl_role: master
+
+    # A unique id for the mysql server (used in replication):
+    mysql_db_id: 7
+
+    firewall_allowed_tcp_ports:
+    - "22"
+    - "80"
+
+  roles:
+     - { role: ansible_uclalib_role_apache }
+     - { role: bennojoy.mysql }
+     - { role: ansible_uclalib_role_php }
+     - { role: ansible_uclalib_role_chrome }
+     - { role: geerlingguy.java}
+     - { role: ansible_uclalib_role_headless_selenium }
+     - { role: arknoll.selenium }
+     - { role: tersmitten.composer }
+     - { role: davidkarban.git }
+     - { role: geerlingguy.firewall }
+     - { role: ansible_uclalib_role_behat }
+```
+- Run the ansible file against your server
+  - `ansible-playbook -i hosts main.yml -u ryan -k -K`
+- After ansible is done restart the machine using 
+  - `shutdown -r now`
+- Go to the domain or ip in the browser, you will see the tests page
+- Installation complete.
+
+
 ## Todos
 - Commands
   - behat:analyze
