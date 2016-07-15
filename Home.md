@@ -100,5 +100,4 @@ Kindly look to the box on the right for feature documentation.
 - Web
   - Add a search box to search by name for the tests (`/`) page.
   - Setup jGrowl to use ajax notifications for when the test is finished.
-- Seeder
-  - Setup the categories seeder
+  - Add create categories to the system.
