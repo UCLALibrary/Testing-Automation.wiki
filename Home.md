@@ -108,3 +108,5 @@ Kindly look to the box on the right for feature documentation.
   - [Jira](https://docs.atlassian.com/jira/REST/6.4.9/)
 - Bugs
   - Make it so you cannot assign the same category to the same test multiple time.
+- Github
+  - Add GUI for github.
