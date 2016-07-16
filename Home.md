@@ -103,7 +103,7 @@ Kindly look to the box on the right for feature documentation.
     - Get a folder of feature files from a github repo and process them into the system
 - Web
   - Add a search box to search by name for the tests (`/`) page.
-  - Setup jGrowl to use ajax notifications for when the test is finished.
+  - [x] Setup jGrowl to use ajax notifications for when the test is finished.
   - Add create categories to the system.
   - In the navbar group the variable and sets into `Templating`
 - Notifications
