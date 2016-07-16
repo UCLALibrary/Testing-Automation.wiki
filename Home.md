@@ -98,21 +98,21 @@ Kindly look to the box on the right for feature documentation.
   
 - Commands
   - behat:analyze
-    - Get all of the plain text and regex to a database.
+    - [ ] Get all of the plain text and regex to a database.
   - behat:pull
-    - Get a folder of feature files from a github repo and process them into the system
+    - [ ] Get a folder of feature files from a github repo and process them into the system
 - Web
-  - Add a search box to search by name for the tests (`/`) page.
+  - [ ] Add a search box to search by name for the tests (`/`) page.
   - [x] Setup jGrowl to use ajax notifications for when the test is finished.
-  - Add create categories to the system.
-  - In the navbar group the variable and sets into `Templating`
+  - [x] Add create categories to the system.
+  - [ ] In the navbar group the variable and sets into `Templating`
 - Notifications
-  - Send Emails, Texts
-  - A meeting is needed to iron out which customers want what detail/format, see the [Jira Ticket](https://jira.library.ucla.edu/browse/WS-816)
-    - [Confluence](https://docs.atlassian.com/atlassian-confluence/REST/latest-server/)
-    - [Jira](https://docs.atlassian.com/jira/REST/6.4.9/)
+  - [ ] Send Emails, Texts
+  - [ ] A meeting is needed to iron out which customers want what detail/format, see the [Jira Ticket](https://jira.library.ucla.edu/browse/WS-816)
+    - [ ] [Confluence](https://docs.atlassian.com/atlassian-confluence/REST/latest-server/)
+    - [ ] [Jira](https://docs.atlassian.com/jira/REST/6.4.9/)
 - Bugs
-  - Make it so you cannot assign the same category to the same test multiple time.
+  - [ ] Make it so you cannot assign the same category to the same test multiple time.
 - Github
-  - Add GUI for github.
+  - [ ] Add GUI for github.
     - (the source url at github needs to be configurable somehow, ie a config file, documented sql command or gui)
