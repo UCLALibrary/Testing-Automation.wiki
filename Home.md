@@ -91,11 +91,11 @@ Kindly look to the box on the right for feature documentation.
 - Installation complete.
 
 ## Todos
-(Jira tickets for these todos are here:
--  [Test / Tune installation and updating of the Testing Framework](https://jira.library.ucla.edu/browse/WS-813)
--  [Add features to the Testing Framework GUI](https://jira.library.ucla.edu/browse/WS-815)
--  [Automatically insert test results into Confluence and/or Jira](https://jira.library.ucla.edu/browse/WS-816)
-
+(Jira tickets for these todos are here:  
+-  [Test / Tune installation and updating of the Testing Framework](https://jira.library.ucla.edu/browse/WS-813)  
+-  [Add features to the Testing Framework GUI](https://jira.library.ucla.edu/browse/WS-815)  
+-  [Automatically insert test results into Confluence and/or Jira](https://jira.library.ucla.edu/browse/WS-816)  
+  
 - Commands
   - behat:analyze
     - Get all of the plain text and regex to a database.
