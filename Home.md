@@ -90,8 +90,12 @@ Kindly look to the box on the right for feature documentation.
 - Go to the domain or ip in the browser, you will see the tests page
 - Installation complete.
 
-
 ## Todos
+(Jira tickets for these todos are here:
+-  [Test / Tune installation and updating of the Testing Framework](https://jira.library.ucla.edu/browse/WS-813)
+-  [Add features to the Testing Framework GUI](https://jira.library.ucla.edu/browse/WS-815)
+-  [Automatically insert test results into Confluence and/or Jira](https://jira.library.ucla.edu/browse/WS-816)
+
 - Commands
   - behat:analyze
     - Get all of the plain text and regex to a database.
@@ -104,6 +108,7 @@ Kindly look to the box on the right for feature documentation.
   - In the navbar group the variable and sets into `Templating`
 - Notifications
   - Send Emails, Texts
+  - A meeting is needed to iron out which customers want what detail/format, see the [Jira Ticket](https://jira.library.ucla.edu/browse/WS-816)
   - [Confluence](https://docs.atlassian.com/atlassian-confluence/REST/latest-server/)
   - [Jira](https://docs.atlassian.com/jira/REST/6.4.9/)
 - Bugs
