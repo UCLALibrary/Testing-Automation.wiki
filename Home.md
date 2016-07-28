@@ -102,7 +102,7 @@ Kindly look to the box on the right for feature documentation.
   - behat:pull
     - [ ] Get a folder of feature files from a github repo and process them into the system
 - Web
-  - [ ] Add a search box to search by name for the tests (`/`) page.
+  - [x] Add a search box to search by name for the tests (`/`) page.
   - [x] Setup jGrowl to use ajax notifications for when the test is finished.
   - [x] Add create categories to the system.
   - [ ] In the navbar group the variable and sets into `Templating`
