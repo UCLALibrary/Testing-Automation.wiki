@@ -105,7 +105,7 @@ Kindly look to the box on the right for feature documentation.
   - [x] Add a search box to search by name for the tests (`/`) page.
   - [x] Setup jGrowl to use ajax notifications for when the test is finished.
   - [x] Add create categories to the system.
-  - [ ] In the navbar group the variable and sets into `Templating`
+  - [x] In the navbar group the variable and sets into `Templating`
 - Notifications
   - [ ] Send Emails, Texts
   - [ ] A meeting is needed to iron out which customers want what detail/format, see the [Jira Ticket](https://jira.library.ucla.edu/browse/WS-816)
