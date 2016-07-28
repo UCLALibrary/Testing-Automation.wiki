@@ -112,7 +112,8 @@ Kindly look to the box on the right for feature documentation.
     - [ ] [Confluence](https://docs.atlassian.com/atlassian-confluence/REST/latest-server/)
     - [ ] [Jira](https://docs.atlassian.com/jira/REST/6.4.9/)
 - Bugs
-  - [ ] Make it so you cannot assign the same category to the same test multiple time.
+  - [x] Make it so you cannot assign the same category to the same test multiple time.
+  - [x] Fix category delete for tests.
 - Github
   - [ ] Add GUI for github.
     - (the source url at github needs to be configurable somehow, ie a config file, documented sql command or gui) (@darrowco... can you explain please.)
