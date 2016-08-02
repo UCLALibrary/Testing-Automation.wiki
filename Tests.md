@@ -56,8 +56,9 @@ On the `/tests` page there is some information displayed that will be useful to 
 
 ### Options Column
 This area is probably the most complex part of the whole page. It has many buttons that I will explain what each one does below.
-- **Execute** - This button will show a dropdown of all of the variable sets in the system. If you click on one of them it will run that test with the variable set you selected.
+- **Execute** - This button will show a drop down of all of the variable sets in the system. If you click on one of them it will run that test with the variable set you selected.
 -  **Add Category** - This button will redirect you to a page where you can add categories to the test you selected.
 - **View** - The view button will show you the page that has the source code for the test, as well as 5 of the most current results for that test. It will also show the analysis, JIRA ticket, and timestamps for each of the results.
-- **Compiled** - This button will show a dropdown of all of the variable sets in the system. If you click on one of them it will *download* the test with the variables from that variable set. 
-- **Edit** - This button will allow you to edit the contents of a 
+- **Compiled** - This button will show a drop down of all of the variable sets in the system. If you click on one of them it will *download* the test with the variables from that variable set. 
+- **Edit** - This button will allow you to edit the contents of a test in browser. We do not recommend doing this, it is better to use a code editor like [atom](http://atom.io).
+- **Delete** - This button will permanently delete any test in the system. Please be careful using this.
