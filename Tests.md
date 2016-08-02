@@ -41,3 +41,23 @@ To execute tests there are three ways to do this.
 6. Then for frequency use the [Laravel Task Scheduling Options](https://laravel.com/docs/master/scheduling) and go down to schedule frequency options and use any of the methods that do **not** require parameters.
 7. If you would like to disable the scheduler then check the `disabled` checkbox.
 8. Click `Create` and the test will run on a recurring schedule.
+
+# Test Information
+On the `/tests` page there is some information displayed that will be useful to all users. This area will talk about all of the abilities on that page.
+
+### Name Column
+- The name column shows the name of the tests. Thats about it for that column.
+
+### File Column
+- The file column shows a button that says `Show/Hide Test Source` which will toggle the source of the test. This allows you to see the actual code and determine if it is useful.
+
+### Last Status Column
+- The last status column shows the last result for each of the tests. It will show whether the test succeeded or failed and how long ago the status was updated.
+
+### Options Column
+This area is probably the most complex part of the whole page. It has many buttons that I will explain what each one does below.
+- **Execute** - This button will show a dropdown of all of the variable sets in the system. If you click on one of them it will run that test with the variable set you selected.
+-  **Add Category** - This button will redirect you to a page where you can add categories to the test you selected.
+- **View** - The view button will show you the page that has the source code for the test, as well as 5 of the most current results for that test. It will also show the analysis, JIRA ticket, and timestamps for each of the results.
+- **Compiled** - This button will show a dropdown of all of the variable sets in the system. If you click on one of them it will *download* the test with the variables from that variable set. 
+- **Edit** - This button will allow you to edit the contents of a 
