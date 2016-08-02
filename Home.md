@@ -112,6 +112,9 @@ Kindly look to the box on the right for feature documentation.
   - [x] Setup jGrowl to use ajax notifications for when the test is finished.
   - [x] Add create categories to the system.
   - [x] In the navbar group the variable and sets into `Templating`
+  - [ ] Move the `Run by Category` to be connected to `+ Create`
+  - [ ] Change the color of the `Execute` button for run by category
+  - [ ] Fix the look of the search bar on the `/tests` page.
 - Notifications
   - [ ] Send Emails, Texts
   - [ ] A meeting is needed to iron out which customers want what detail/format, see the [Jira Ticket](https://jira.library.ucla.edu/browse/WS-816)
