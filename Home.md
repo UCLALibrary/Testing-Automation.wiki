@@ -109,8 +109,8 @@ Kindly look to the box on the right for feature documentation.
 - Notifications
   - [ ] Send Emails, Texts
   - [ ] A meeting is needed to iron out which customers want what detail/format, see the [Jira Ticket](https://jira.library.ucla.edu/browse/WS-816)
-    - [ ] [Confluence](https://docs.atlassian.com/atlassian-confluence/REST/latest-server/)
-    - [ ] [Jira](https://docs.atlassian.com/jira/REST/6.4.9/)
+    - [-] [Confluence](https://docs.atlassian.com/atlassian-confluence/REST/latest-server/)
+    - [x] [Jira](https://docs.atlassian.com/jira/REST/6.4.9/)
 - Bugs
   - [x] Make it so you cannot assign the same category to the same test multiple time.
   - [x] Fix category delete for tests.
