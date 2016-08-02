@@ -5,6 +5,9 @@ Kindly look to the box on the right for feature documentation.
 # Learning how to use Behat-GUI?
 - [Starting](https://github.com/UCLALibrary/Testing-Automation/wiki/Starting)
 
+## Feature Documentation
+- [Tests](https://github.com/UCLALibrary/Testing-Automation/wiki/Tests)
+
 
 # Python Scripts
 - [FriendlyMessages](https://github.com/UCLALibrary/Testing-Automation/wiki/How-to-update-friendly-messages-for-new-errors)
