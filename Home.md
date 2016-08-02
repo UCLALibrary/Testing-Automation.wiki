@@ -117,6 +117,7 @@ Kindly look to the box on the right for feature documentation.
   - [ ] Change the color of the `Execute` button for run by category
   - [ ] Fix the look of the search bar on the `/tests` page.
   - [ ] Fix the scheduler page so that it is easier to use.
+  - [ ] Add table-bordered to Tests table.
 - Notifications
   - [ ] Send Emails, Texts
   - [ ] A meeting is needed to iron out which customers want what detail/format, see the [Jira Ticket](https://jira.library.ucla.edu/browse/WS-816)
