@@ -7,6 +7,7 @@ Kindly look to the box on the right for feature documentation.
 
 ## Feature Documentation
 - [Tests](https://github.com/UCLALibrary/Testing-Automation/wiki/Tests)
+- [Reports](https://github.com/UCLALibrary/Testing-Automation/wiki/Reports)
 
 
 # Python Scripts
