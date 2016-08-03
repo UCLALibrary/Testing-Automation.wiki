@@ -1,4 +1,4 @@
-**(If you delete a test, the results will still stay alive on the server. There is no way to delete test results.)**
+**(If you delete a test, the results will still stay alive on the server. There is no way to delete test results on the interface)**
 
 # How to Add
 When you want to add a test to the behat system there are **6** steps.
