@@ -116,7 +116,7 @@ Kindly look to the box on the right for feature documentation.
   - [x] Move the `Run by Category` to be connected to `+ Create`
   - [x] Change the color of the `Execute` button for run by category
   - [x] Fix the look of the search bar on the `/tests` page.
-  - [ ] Fix the scheduler page so that it is easier to use.
+  - [x] Fix the scheduler page so that it is easier to use.
   - [x] Add table-bordered to Tests table.
 - Notifications
   - [ ] Send Emails, Texts
