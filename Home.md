@@ -118,6 +118,9 @@ Kindly look to the box on the right for feature documentation.
   - [x] Fix the look of the search bar on the `/tests` page.
   - [x] Fix the scheduler page so that it is easier to use.
   - [x] Add table-bordered to Tests table.
+  - [ ] Add glyphicon-tasks to run by category
+  - [ ] Change `execute` to `run test`
+  - [ ] Change `+ Create` on tests page to `+ Create Test`
 - Notifications
   - [ ] Send Emails, Texts
   - [ ] A meeting is needed to iron out which customers want what detail/format, see the [Jira Ticket](https://jira.library.ucla.edu/browse/WS-816)
