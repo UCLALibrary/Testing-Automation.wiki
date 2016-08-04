@@ -119,11 +119,14 @@ Kindly look to the box on the right for feature documentation.
   - [x] Fix the scheduler page so that it is easier to use.
   - [x] Add table-bordered to Tests table.
   - [ ] Add glyphicon-tasks to run by category
-  - [ ] Change `execute` to `run test`
-  - [ ] Change `+ Create` on tests page to `+ Create Test`
+  - [x] Change `execute` to `run test`
+  - [x] Change `+ Create` on tests page to `+ Create Test`
+  - [ ] On Reports/Analysis of Message, put in color code key on right-hand side (red, green, yellow, blue)
+  - [ ] Clicking the `Behat` button should take us to the `Home` page
 - Notifications
   - [ ] Send Emails, Texts
-  - [ ] A meeting is needed to iron out which customers want what detail/format, see the [Jira Ticket](https://jira.library.ucla.edu/browse/WS-816)
+  - [ ] A meeting is needed to iron out which customers want what detail/format, see the [Jira Ticket]
+(https://jira.library.ucla.edu/browse/WS-816)
     - [ ] [Confluence](https://docs.atlassian.com/atlassian-confluence/REST/latest-server/)
     - [x] [Jira](https://docs.atlassian.com/jira/REST/6.4.9/)
 - Bugs
