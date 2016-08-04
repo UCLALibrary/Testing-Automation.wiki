@@ -118,7 +118,7 @@ Kindly look to the box on the right for feature documentation.
   - [x] Fix the look of the search bar on the `/tests` page.
   - [x] Fix the scheduler page so that it is easier to use.
   - [x] Add table-bordered to Tests table.
-  - [ ] Add glyphicon-tasks to run by category
+  - [x] Add glyphicon-tasks to run by category
   - [x] Change `execute` to `run test`
   - [x] Change `+ Create` on tests page to `+ Create Test`
   - [ ] On Reports/Analysis of Message, put in color code key on right-hand side (red, green, yellow, blue)
