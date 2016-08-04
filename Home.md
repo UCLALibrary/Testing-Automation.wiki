@@ -121,8 +121,8 @@ Kindly look to the box on the right for feature documentation.
   - [x] Add glyphicon-tasks to run by category
   - [x] Change `execute` to `run test`
   - [x] Change `+ Create` on tests page to `+ Create Test`
-  - [ ] On Reports/Analysis of Message, put in color code key on right-hand side (red, green, yellow, blue)
-  - [ ] Clicking the `Behat` button should take us to the `Home` page
+  - [x] On Reports/Analysis of Message, put in color code key on right-hand side (red, green, yellow, blue)
+  - [x] Clicking the `Behat` button should take us to the `Home` page
 - Notifications
   - [ ] Send Emails, Texts
   - [ ] A meeting is needed to iron out which customers want what detail/format, see the [Jira Ticket]
